@@ -95,6 +95,7 @@ h1{max-width:900px;font-size:clamp(46px,7vw,96px);line-height:1.02;letter-spacin
 .about{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:64px;align-items:center}
 .about img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:4px}
 .about blockquote{font:italic 500 clamp(29px,3.2vw,42px)/1.2 'Cormorant Garamond',Georgia,serif}
+.about blockquote b{font-style:normal;font-weight:500}
 .about blockquote~p{margin-top:28px;color:var(--soft)}
 .yes{border-top:1px solid rgba(243,235,221,.12)}.yes .w{padding-top:84px;padding-bottom:84px;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:48px}
 .yes .eye{margin-bottom:12px}.yes .g{color:var(--grey)}.yes p:not(.eye){font-size:18px}
@@ -210,7 +211,7 @@ document.body.className = IDIOMA;
 <section class="w sec about" id="about">
   <img src="banus.webp" alt="Puerto Banús, Marbella" loading="lazy" width="1920" height="1288">
   <div><p class="eye" data-lang="es">Detrás de Sun&amp;Pádel</p><p class="eye" data-lang="en">Behind Sun&amp;Pádel</p>
-  <blockquote data-lang="es">«Llevo años hablando de hospitalidad en el pádel. Sun&amp;Pádel es lo que pasa cuando dejo de hablar y lo hago.»</blockquote><blockquote data-lang="en">“I’ve been talking about hospitality in padel for years. Sun&amp;Pádel is what happens when I stop talking and start doing it.”</blockquote>
+  <blockquote data-lang="es">«Llevo años hablando de hospitalidad en el pádel. <span style="white-space:nowrap">Sun<b>&amp;</b>Pádel</span> es lo que pasa cuando dejo de hablar y lo hago.»</blockquote><blockquote data-lang="en">“I’ve been talking about hospitality in padel for years. <span style="white-space:nowrap">Sun<b>&amp;</b>Pádel</span> is what happens when I stop talking and start doing it.”</blockquote>
   <p data-lang="es">Soy Luis González. Vivo en Estepona y llevo más de diez años trabajando en hostelería en la Costa del Sol, de cara al cliente. También fundé Bola Pádel, un medio de pádel. Conozco los clubes, la costa y lo que hace que un viajero se sienta bien atendido.</p><p data-lang="en">I’m Luis González. I live in Estepona and I’ve spent more than ten years working in hospitality on the Costa del Sol, face to face with guests. I also founded Bola Pádel, a padel media outlet. I know the clubs, the coast and what makes a traveller feel looked after.</p></div>
 </section>
 
